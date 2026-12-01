@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "release": "3.42",
-  "publishedAt": "2026-11-13T04:43:48.531Z",
+  "release": "3.43",
+  "publishedAt": "2026-12-01T03:03:45.256Z",
   "ios": {
     "build": 80
   },
   "android": {
-    "build": 64
+    "build": 65
   },
   "web": {
-    "entry": "entry-9e000a74235c51fb6793563ff7d1e206.js"
+    "entry": "entry-1b5c373c545baf9c3bae05784e15f6ec.js"
   },
   "notes": {
-    "en": "Type @ in a group to pick who a message is for. An unsent message stays in its own chat and shows as Draft in the list.",
-    "ko": "그룹에서 @를 입력해 누구에게 하는 말인지 고를 수 있습니다. 보내지 않은 글은 그 대화방에 남고 목록에 '작성 중'으로 보입니다.",
-    "es": "Escribe @ en un grupo para elegir para quién es un mensaje. Un mensaje sin enviar se queda en su chat y aparece como Borrador en la lista."
+    "en": "Photos open with arrows through the chat's other photos. A pasted picture opens one sheet that starts empty. New accounts keep their signup password.",
+    "ko": "사진을 열면 화살표로 대화방의 다른 사진을 넘겨 볼 수 있습니다. 붙여넣은 사진은 비어 있는 창 하나에서 시작합니다. 새 계정의 가입 비밀번호가 유지됩니다.",
+    "es": "Las fotos se abren con flechas para recorrer las demás fotos del chat. Una imagen pegada abre una sola ventana vacía. Las cuentas nuevas conservan su contraseña."
   }
 }
