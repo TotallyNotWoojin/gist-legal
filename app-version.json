@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "release": "3.43",
-  "publishedAt": "2026-12-01T18:25:05.111Z",
+  "publishedAt": "2026-12-08T02:24:33.468Z",
   "ios": {
-    "build": 81
+    "build": 80
   },
   "android": {
     "build": 65
