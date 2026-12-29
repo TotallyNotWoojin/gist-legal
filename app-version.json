@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "release": "3.43",
-  "publishedAt": "2026-12-08T17:38:40.045Z",
+  "release": "3.44",
+  "publishedAt": "2026-12-29T04:21:52.429Z",
   "ios": {
-    "build": 82
+    "build": 83
   },
   "android": {
-    "build": 65
+    "build": 66
   },
   "web": {
-    "entry": "entry-1b5c373c545baf9c3bae05784e15f6ec.js"
+    "entry": "entry-f360302b6fbf8388891782cf7ff0cd09.js"
   },
   "notes": {
-    "en": "Photos open with arrows through the chat's other photos. A pasted picture opens one sheet that starts empty. New accounts keep their signup password.",
-    "ko": "사진을 열면 화살표로 대화방의 다른 사진을 넘겨 볼 수 있습니다. 붙여넣은 사진은 비어 있는 창 하나에서 시작합니다. 새 계정의 가입 비밀번호가 유지됩니다.",
-    "es": "Las fotos se abren con flechas para recorrer las demás fotos del chat. Una imagen pegada abre una sola ventana vacía. Las cuentas nuevas conservan su contraseña."
+    "en": "The project's name shows once, at the top; tap it to go to another project. What you write stays above the keyboard on an unfolded phone held sideways. A photo used before can be your profile photo again. Gist asks once if AI may translate your messages.",
+    "ko": "프로젝트 이름은 대화방 맨 위에 한 번만 나오고, 누르면 다른 프로젝트로 갑니다. 폴드를 펼쳐 가로로 쓸 때도 쓰고 있는 글이 자판에 가려지지 않습니다. 전에 썼던 사진을 다시 프로필 사진으로 고를 수 있습니다. AI 번역을 허용할지 한 번 묻습니다.",
+    "es": "El nombre del proyecto aparece una vez, arriba; tócalo para ir a otro. Lo que escribes queda por encima del teclado en un teléfono desplegado en horizontal. Una foto ya usada puede volver a ser tu foto de perfil. Gist pregunta una vez si la IA puede traducir tus mensajes."
   }
 }
